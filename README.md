@@ -35,7 +35,9 @@
 - [server/main.c](server/main.c): 서버 데몬 기동 및 동적 공유 라이브러리(`libRemoteIO.so`)의 `dlopen` 진입점
 - [client/CMakeLists.txt](client/CMakeLists.txt): 클라이언트 프로그램 빌드 설정
 - [client/main.c](client/main.c): 시그널 마스킹 처리 및 표준 입출력 중계 클라이언트 (Dumb Terminal)
-- [docs/development_document.md](docs/development_document.md): 상세 개발 문서 (일정, 아키텍처 및 보완 조치)
+
+[TCP 서버 구조와 제어권 처리 과정 보기](https://lkj000619.github.io/#project-tcp)
+
 ## 3. 빌드 방법
 ### 빌드 요구사항
 - CMake 3.10 이상
